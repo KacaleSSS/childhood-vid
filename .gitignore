@@ -1,0 +1,5 @@
+.DS_Store
+._*
+/production/手影投影/caster
+/production/手影投影/scratch/
+__pycache__/

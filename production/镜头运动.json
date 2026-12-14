@@ -1,0 +1,930 @@
+[
+  {
+    "id": "commute",
+    "frames": 97,
+    "cut_frames": 97,
+    "fps": 24.0,
+    "key": "commute",
+    "prompt": "An intimate continuous shot inside a moving bus, late in the evening. A Chinese woman with short black hair and a tan coat is lost in thought looking down. She blinks, slowly raises her eyes to the left and turns slightly towards the rain on her window, as if she just noticed something. Soft moving gold and red reflections pass across the window and her face as the bus moves, blue streetlights glide by. Quiet breathing, natural changes of focus, the camera moves gently with the bus. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 2040,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "2f1ab179c3390b701eb921efa8651dac68e47942b29cb098e1336f5416b50159"
+    },
+    "dtype": "bfloat16",
+    "name": "commute-1920x1088-bdd9d504ba758cca"
+  },
+  {
+    "id": "shoes",
+    "frames": 97,
+    "cut_frames": 96,
+    "fps": 24.0,
+    "key": "bench_front",
+    "prompt": "A real-time locked frontal view of four little legs over the front edge of a worn teal bus seat. The girl's dangling pair of small RED sneakers at left gently swing back and forth to a private little rhythm, one left then one right, as if too small for her feet to reach the floor. Her knees stay on the front edge of the bench. The other boy's two dark blue shoes at right stay planted on the floor without moving. There is a clear gap of air between the small red shoes and the floor throughout. Sunlight falling through passing trees flickers softly over the four sneakers and damp ribbed floor. Warm summer light, vivid tactile canvas and laces, restrained movement, natural gravity. A static camera, no change in viewpoint or focus, one continuous take of a little moment on the bus from an intimate 35mm movie.",
+    "seed": 4073,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "bb28866f1b1db42fbd2a2c370fb171c03880cf9c88c5c53e85a9d1b0618269f4"
+    },
+    "dtype": "bfloat16",
+    "name": "shoes-1920x1088-75816e647bc58368"
+  },
+  {
+    "id": "oldbus",
+    "frames": 97,
+    "cut_frames": 96,
+    "fps": 24.0,
+    "key": "bus_clear",
+    "prompt": "The old blue and cream local bus drives steadily away from the camera down the narrow wet street under a canopy of leafy plane trees in China. The wheels turn and throw a fine mist behind, the red taillights get smaller, the foreground puddle ripples slightly in the drizzle. Sunbeams and leaves move in a light breeze. Locked-off low camera stays with the puddle while the bus recedes. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 2114,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "a20eadee830bfe4928c47a7b8d29e32caa35faf1b19682e199cc37a4af3053d1"
+    },
+    "dtype": "bfloat16",
+    "name": "oldbus-1920x1088-c09edef4ba1678c3"
+  },
+  {
+    "id": "window",
+    "frames": 97,
+    "cut_frames": 95,
+    "fps": 24.0,
+    "key": "window",
+    "prompt": "Two little Chinese siblings on the bus lean a little closer to the rain-dotted window together. Their eyes follow two tiny raindrops slowly down and to the left. The older boy raises his eyebrows in anticipation, his little sister stifles a delighted smile. They stay close, fascinated, leaning over the same blue seat. A flicker of dappled green and warm sun passes outside the window and over their cheeks as the bus travels. Unposed two-shot, natural handheld stillness. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 2151,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "ccde136850df8c4c0e20fd2fe3c1e59b888bd156506d3b628399a58a662b3bff"
+    },
+    "dtype": "bfloat16",
+    "name": "window-1920x1088-256b8833a1e0cec2"
+  },
+  {
+    "id": "pick",
+    "frames": 97,
+    "cut_frames": 97,
+    "fps": 24.0,
+    "key": "pick",
+    "prompt": "The camera is extremely close to the outside of a drop of rain on a bus window, with a small fingertip touching from the inside. The bead of water quivers and slides a short distance slowly DOWN the glass. The fingertip follows it down closely and stops. Sunlight sparkles in the transparent drops. The green and gold bokeh drifts horizontally outside the bus. Gentle macro camera follows the finger and the drop. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 2188,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "4262ad55d24c8762211fd428ab791b3880b0a6514577fa4808c66079c980638b"
+    },
+    "dtype": "bfloat16",
+    "name": "pick-1920x1088-873f237254a95d43"
+  },
+  {
+    "id": "eye",
+    "frames": 49,
+    "cut_frames": 48,
+    "fps": 24.0,
+    "key": "eye",
+    "prompt": "Extreme macro shot of a little girl's eye in profile. Her eye shifts slightly downwards, tracking something below her on the rainy window. A single quick blink, delicate eyelashes catch the gold sunlight. Tiny flickers of sun pass through the wet glass, trees reflected in her iris. The camera holds steady, focus remains on the eye. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 2225,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "d3b1323e82238ff20d7b0976f07a707a4ff166d59c521a32d7213a0d665a4ec5"
+    },
+    "dtype": "bfloat16",
+    "name": "eye-1920x1088-f4723b5a9ebf3432"
+  },
+  {
+    "id": "ask",
+    "frames": 97,
+    "cut_frames": 97,
+    "fps": 24.0,
+    "key": "ask",
+    "prompt": "An inquisitive seven year old Chinese girl with short bangs and a red hair clip looks up at her older brother to screen right. She tilts her chin up and with an absolutely serious furrowed brow asks him a short question. Her lips close and she waits expectantly. Her brother's shoulder stays out of focus on the edge. Soft moving patches of light from the bus window, subtle camera vibration as the bus moves. Close portrait. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 2262,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "d93ee1e465069935cab87854dc4ee2149ec227d04bdd09741c0bfd5c1c30973b"
+    },
+    "dtype": "bfloat16",
+    "name": "ask-1920x1088-9b53521fecbc57ad"
+  },
+  {
+    "id": "think",
+    "frames": 105,
+    "cut_frames": 96,
+    "fps": 24.0,
+    "key": "think",
+    "prompt": "A boy in a striped jersey sitting on a moving bus pretends to think carefully about a serious question. He looks down to his left at his sister for a moment, blinks once, slowly raises one eyebrow, presses his lips together and gives her the tiniest knowing smile. His head remains facing her and in the same part of the frame. The bus sways almost imperceptibly. Soft steady light from the window. A completely still camera holds its focus on his brown eyes, a candid close portrait from beginning to end. A single continuous live action shot on 35mm film. Ordinary real childhood, warm and understated.",
+    "seed": 2798,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "5edd03a5260e047a08335f3fd35d68d98f1cb56365b006222e928d6ffe6c46be"
+    },
+    "dtype": "bfloat16",
+    "name": "think-1920x1088-ca9ac28b62ac53c3"
+  },
+  {
+    "id": "start",
+    "frames": 49,
+    "cut_frames": 48,
+    "fps": 24.0,
+    "key": "start",
+    "prompt": "Extreme macro insert, a child's single index finger presses the large ivory return key down with a decisive click. The springy key dips under his fingertip then rises as he releases the pressure. The sunlit dust on the old plastic keyboard sparkles, tiny particles drift by. Fixed low camera focused on his fingertip. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 2336,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "1c59bb4d7187f3828d7f47ea2c24586e94a63c772d2e8eb23ca4fb8b62e3b76d"
+    },
+    "dtype": "bfloat16",
+    "name": "start-1920x1088-16f2e8b458da2e7c"
+  },
+  {
+    "id": "pc",
+    "frames": 105,
+    "cut_frames": 96,
+    "fps": 24.0,
+    "key": "waiting",
+    "prompt": "One locked-off over-the-shoulder medium close-up of two siblings next to each other waiting for their computer to finish loading. The computer monitor at the center and the desk are absolutely fixed on a tripod, same composition and lens for the entire shot. Both children keep staring straight ahead, facing away from us the whole time. With shy impatience both lean just a tiny bit closer together towards the monitor then settle back, with a tiny sympathetic upward bob of her brother's chin and slight natural movements of their shoulders from breathing. The little girl's scarlet hair clip remains in the same spot in her hair on the right, catching the sunlight. Their hands stay down out of sight beneath the desktop at all times. Soft curtain shifting in a breeze at the edge of the frame. Sunlight in an old apartment, real 35mm film. A quiet candid moment. Extremely subtle human gestures, calm, seamless camera lock, fixed focal length.",
+    "seed": 6864,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "lastguide": "waiting",
+    "sourcehash": {
+      "key": "1a617d42fc1d03fedf2a3ad792c03d8fc0723388f69aae47bd70d5bfe4a85ef4",
+      "lastguide": "1a617d42fc1d03fedf2a3ad792c03d8fc0723388f69aae47bd70d5bfe4a85ef4"
+    },
+    "dtype": "bfloat16",
+    "name": "pc-1920x1088-357d75ee0e9c620b"
+  },
+  {
+    "id": "cover",
+    "frames": 97,
+    "cut_frames": 96,
+    "fps": 24.0,
+    "key": "bare",
+    "prompt": "One static close-up of a computer screen. A little girl brings her one small right hand in a yellow sleeve into view diagonally from the lower left and places her hand flat against the glass to cover the blue loading bar. Her palm faces the screen, straight fingers together pointing to the right. She leaves it there, covering the blue bar with her little hand, as warm sunlight falls across her knuckles. The computer and the loading bar remain perfectly stable throughout. One simple gesture from bottom left to the middle, a completely still camera. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 2410,
+    "lastguide": "cover",
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "45f00d5a057f04219cf2e1a108647e2b2e88b6f416f3d66ec2084d5003d69a2d",
+      "lastguide": "7b6f24adc6049124ce4844bb62fbff9ac19a349c46ebd250369a51c95eefda37"
+    },
+    "dtype": "bfloat16",
+    "name": "cover-1920x1088-12c11af7ebd06017"
+  },
+  {
+    "id": "peek",
+    "frames": 65,
+    "cut_frames": 48,
+    "fps": 24.0,
+    "key": "peek",
+    "prompt": "Real-time intimate close-up of the boy peeking through a gap between his fingers. His open eye moves to the left to peek at the computer, blinks once and stays there, his cheek lifts slightly as he holds back a laugh. The hand remains still over the same part of his face throughout. Camera is locked, focus is on the little glint in his visible eye. Gentle sunlight from the window, quiet playful acting. A single shot on 35mm film.",
+    "seed": 2946,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "330fbcdb72bddb35061ed7291cc2ad5ae313ed14a9d720beda734f176e3086dd"
+    },
+    "dtype": "bfloat16",
+    "name": "peek-1920x1088-651fb2eb44c6da01"
+  },
+  {
+    "id": "grin",
+    "frames": 65,
+    "cut_frames": 48,
+    "fps": 24.0,
+    "key": "grin",
+    "prompt": "Very intimate locked close-up of a little Chinese girl sitting at an old family computer. She keeps looking at the screen just off to the left. Her secret little smile grows into a pleased toothy grin. Her eyebrows lift, the corners of her eyes crinkle and she lets out a tiny breath of laughter. Her face stays in exactly this framing and in sharp focus for the whole shot. Soft blue screen light on her cheek, the warm afternoon sun catches the delicate hairs by her red clip. The camera is completely steady and stays with her reaction. Natural skin, very small movements, a single continuous live action take on 35mm film.",
+    "seed": 2983,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "2bad4b9302396ae024fb422af2c653a487b16cc999e80eab5f3614becb8f3b72"
+    },
+    "dtype": "bfloat16",
+    "name": "grin-1920x1088-675ce59674166903"
+  },
+  {
+    "id": "islands",
+    "frames": 97,
+    "cut_frames": 96,
+    "fps": 24.0,
+    "key": "archipelago",
+    "prompt": "A fixed camera shows two siblings playing an imaginary game in the living room of their childhood. The young girl on the left balances cautiously on the orange cushion, her arms out at her sides like an airplane, she moves her arms slightly and looks down at the gap, hesitating. Both feet remain still next to one another on the same orange cushion. She is deciding what to do. Her brother kneeling over the plaid pillow smiles up at her, with a small nod of encouragement. He watches her carefully. Both children stay where they are. The empty green cushion between them stays completely still. A slight breeze stirs a lace curtain at the left. A fixed tripod wide shot, the parquet floor and the three separate cushions stay still the entire time. Naturally swaying hair, delicate layers of light, unposed expressions of real children, a cherished summer memory on 35mm film.",
+    "seed": 4517,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "a0bb0c8edcd3d804cb1226c171a27293ec41c5e1f6e4a86955d938b7f8365fa4"
+    },
+    "dtype": "bfloat16",
+    "name": "islands-1920x1088-afffebf2d9b2731b"
+  },
+  {
+    "id": "toes",
+    "frames": 49,
+    "cut_frames": 48,
+    "fps": 24.0,
+    "key": "toes",
+    "prompt": "Low close-up on two small socked feet standing on a soft orange cushion at far left. She shifts her weight onto her toes; the cushion indents and springs very slightly under her feet. Her toes still point toward the distant green pillow at right. Light ripples from an open window on the empty wood floor between them. Both cushions stay in place. The camera is locked down. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 2558,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "fcf220a86206dd62b18ee873dff0d4863ebdac9151d96d90967b21c296033eca"
+    },
+    "dtype": "bfloat16",
+    "name": "toes-1920x1088-8d2b4e6367a2ed82"
+  },
+  {
+    "id": "lava",
+    "frames": 49,
+    "cut_frames": 48,
+    "fps": 24.0,
+    "key": "lava",
+    "prompt": "A motion picture of a child's imagination. Low fixed camera. The floor between the cushions has become a glistening, slow-moving river of glowing orange lava, the dark crust breaks and slowly rolls, revealing bright orange ribbons of molten rock underneath. Amber light dances over the cushions and the edge of the white socks. The cushions and child remain intact in their exact places. Convincing practical effects, fluid movement, fixed frame. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 2595,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "d9ba92d761411a9fd8545b210a66c88dcc73f695ea8203823a8378fe50beac50"
+    },
+    "dtype": "bfloat16",
+    "name": "lava-1920x1088-c721a2211349d38e"
+  },
+  {
+    "id": "hesitate",
+    "frames": 105,
+    "cut_frames": 96,
+    "fps": 24.0,
+    "key": "hesitate",
+    "prompt": "An intimate still portrait of a Chinese girl with a short black bob, yellow cardigan and a red hair clip. She is standing very still, working up the courage to hop across a gap on the living room floor. She studies something below her to her right, bites her lip, glances up briefly towards her older brother, then drops her eyes again, undecided. She is still in the same spot at the end of the shot. Calm natural sunlight, a little movement in her bangs. Camera locked off on her face. Small changes in expression, one continuous realistic 35mm film close-up.",
+    "seed": 3131,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "97075eb55cd01ac3ded6d756de782ee1fc8415ed5e51020b20b804327b732329"
+    },
+    "dtype": "bfloat16",
+    "name": "hesitate-1920x1088-dda07a2f9b000d41"
+  },
+  {
+    "id": "slide",
+    "frames": 73,
+    "cut_frames": 73,
+    "fps": 24.0,
+    "key": "slide",
+    "prompt": "Low fixed close-up on two sofa cushions on the wood floor with a gap in the center. The child's white socked feet on the orange cushion at screen left stay completely still. At screen right the boy's striped sleeve reaches out further as his hand gently but decisively slides the whole dark green cushion across the floor TO THE LEFT, closing almost the entire gap and stopping close beside the orange one. Hand stays on the green cushion all the way. Single horizontal action with real weight and friction. Same framing throughout. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 2669,
+    "end": "slide_end",
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "3fb645ef9f823eaf480515c6a609d60fc38d78eca84a20234beff271ecc80257",
+      "end": "0d4432c814fa39fe919fb9f4a9d1eaf50373b75f23d574b5ddb77475a2edce01"
+    },
+    "dtype": "bfloat16",
+    "name": "slide-1920x1088-e09a5e58e548ddf2"
+  },
+  {
+    "id": "wink",
+    "frames": 73,
+    "cut_frames": 71,
+    "fps": 24.0,
+    "key": "wink",
+    "prompt": "Close up on the older brother propped on his elbows on the floor looking up toward his little sister off screen to the left. He raises his eyebrows, gives a tiny nod, acting completely innocent, then almost cracks up with a mischievous smile. His head stays low behind the cushion. Warm moving curtain light. Natural handheld intimacy. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 2706,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "08acdfc4eea05fe6f5295ad60da0b4534949dffa73f0a8c586da7761ba076441"
+    },
+    "dtype": "bfloat16",
+    "name": "wink-1920x1088-1161e2af44cad440"
+  },
+  {
+    "id": "leap",
+    "frames": 97,
+    "cut_frames": 96,
+    "fps": 24.0,
+    "key": "gather",
+    "prompt": "A single physically realistic little broad jump in beautiful, fluid slow motion. Side view, camera is completely locked. The little Chinese girl is crouching on the left orange sofa cushion. She pushes herself off with BOTH FEET AT ONCE and swings her arms forward. Her hair flies up as she springs up AND TO THE RIGHT in one short arc, with both socked feet together off the cushions in the air. She lands just once on the centre of the green cushion on the right on both feet, bends her knees and balances, triumphant, smiling at her brother off camera to the right. Both feet stay firmly planted on the green pillow once she lands. As her weight leaves the orange pillow it puffs back up, then the green cushion dips to receive her. The cushions are stationary side by side and remain touching each other at the same seam the entire time. One natural hop, an arc with forward momentum and gravity, loose hair and cloth lagging naturally behind, shoulders and hips moving together. The camera and room do not move. An unbroken 35mm film shot of a happy family moment, gentle warm natural light, lifelike texture.",
+    "seed": 4739,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "apex": "flight",
+    "apex_frame": 39,
+    "apex_weight": 1,
+    "end": "alight",
+    "sourcehash": {
+      "key": "2ef07c9411448b9de2827585a8da013e205a3ab9363032617b57ffb720354038",
+      "end": "d1d0c4a632aac6ce9471798233b7cdc1909e917d34d04cbd8e60d06c48d0c70e",
+      "apex": "8473b300587cfc7718ae1d8a03ad7022a62fd0a120c0cb67a283246be27b4f98"
+    },
+    "dtype": "bfloat16",
+    "name": "leap-1920x1088-61fa62523a012f5e"
+  },
+  {
+    "id": "floor",
+    "frames": 97,
+    "cut_frames": 96,
+    "fps": 24.0,
+    "key": "floor",
+    "prompt": "Two children lying on their stomachs on the warm wood floor make two tiny toys come to life on top of old books. The older boy on the right makes the little orange-helmet astronaut walk a few steps, his sister follows with the little green toy. Their eyes follow the toys, completely absorbed in pretending. They smile a little. The camera slowly creeps in at toy level. Sunlight glints on plastic, children's fingers move naturally. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 2817,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "7e4923e09334a005bd077874618c4df7fe0dd05dadf6ce3d59f75aa0ae285346"
+    },
+    "dtype": "bfloat16",
+    "name": "floor-1920x1088-edde6488ea7f3010"
+  },
+  {
+    "id": "explorer",
+    "frames": 49,
+    "cut_frames": 49,
+    "fps": 24.0,
+    "key": "explorer",
+    "prompt": "A tiny toy astronaut with a bright orange helmet is held between a child's fingertips. The boy makes this little plastic explorer take two determined steps to the right on the reddish old book cover, marching as the camera tracks along at toy level. Real macro photography, extremely shallow focus, amber rim light. Keep the suit and helmet unchanged. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 2854,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "0b2c6779355813ecb57fb2d8becafe68ae51066df8d6fad2da0b112621922ce9"
+    },
+    "dtype": "bfloat16",
+    "name": "explorer-1920x1088-ef0a158749c346ad"
+  },
+  {
+    "id": "dinner",
+    "frames": 97,
+    "cut_frames": 97,
+    "fps": 24.0,
+    "key": "dinner",
+    "prompt": "In a low intimate close-up of a seven-year-old lying on the floor, the girl rests her cheek closer to the wooden floor and smiles gently at the two miniature toys side by side in front of her. Her eyes shift from the little green toy to the orange helmet and then she looks up towards her brother, with a laugh in her eyes. Foreground remains softly blurred. Warm light moves on the floor. Slow, gentle camera drift. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 2891,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "35c8878e203a581b49500d8d81dfabab46439b0a8d387995ca30c9126cf03f2a"
+    },
+    "dtype": "bfloat16",
+    "name": "dinner-1920x1088-0ef30cd0d6f18e60"
+  },
+  {
+    "id": "branch",
+    "frames": 49,
+    "cut_frames": 47,
+    "fps": 24.0,
+    "key": "branch",
+    "prompt": "A striped sleeve reaches down, a small hand curls its fingers around the long straight wooden stick, lifts the stick off the leaf-covered ground. A few crisp autumn leaves stir and tumble back to the forest floor. Low sun through trees. Close low-angle camera tilts up slightly to follow the wood. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 2928,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "e3c817572f5fb61cd5e88a1d3557a790a1d03c563ca2ee13150f68133206ad1c"
+    },
+    "dtype": "bfloat16",
+    "name": "branch-1920x1088-b415b14381d89852"
+  },
+  {
+    "id": "king",
+    "frames": 49,
+    "cut_frames": 48,
+    "fps": 24.0,
+    "key": "king",
+    "prompt": "Low-angle portrait of a boy in green and cream stripes holding a perfectly straight twig like the royal sceptre of a king. He raises his head with exaggerated dignity, lifts the stick upright, his chest puffs out proudly, thin smile. Leaves flicker in the gold light. Short upward camera drift. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 2965,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "040b0476dfcbfed269b4d2011da5cfa5983ea9d475ae4896886558bc8b931e61"
+    },
+    "dtype": "bfloat16",
+    "name": "king-1920x1088-2e0b5d055ea99ba1"
+  },
+  {
+    "id": "queen",
+    "frames": 97,
+    "cut_frames": 96,
+    "fps": 24.0,
+    "key": "queen",
+    "prompt": "The little girl in a folded paper crown and a yellow cardigan takes her new job as queen very seriously. She holds her wooden staff upright and turns her head slowly to survey the kingdom on her right, chin raised. The paper crown and the ends of her hair ruffle in the breeze. Dappled sunny leaves rustle in the background. Camera circles just a few degrees at child height. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 3002,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "0f877cb50e6a93ba83c42a5644ade4a9e54598177f473444f5b9b61ab369b982"
+    },
+    "dtype": "bfloat16",
+    "name": "queen-1920x1088-23d121e2789c8041"
+  },
+  {
+    "id": "procession",
+    "frames": 97,
+    "cut_frames": 96,
+    "fps": 24.0,
+    "key": "procession",
+    "prompt": "Wide pastoral tracking shot, the girl in the paper crown leads, walking confidently to screen right, holding the straight wooden staff upright. Her older brother marches comically right behind her like a royal guard. Their steps fall into rhythm as the camera tracks right alongside them. Autumn grass and backlit leaves dance in the wind, warm sunlight spreads over the little hill. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 3039,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "61374f117c7953be51ac4c574596fe65012e0a52b32cffd791a94686155c709e"
+    },
+    "dtype": "bfloat16",
+    "name": "procession-1920x1088-bac28d34c13f960f"
+  },
+  {
+    "id": "ice",
+    "frames": 49,
+    "cut_frames": 49,
+    "fps": 24.0,
+    "key": "ice",
+    "prompt": "The very tip of a slender icicle under an old Chinese roof in winter sunlight. A clear bead of meltwater swells, stretches slowly under its own weight and drops out of frame, leaving a tiny sparkle at the tip. Snowflakes float by out of focus. A locked macro camera observes the water. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 3076,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "ca34495b721999150e6f4ab4f137f8126eed033becd3e2ca343c3883ad008f3e"
+    },
+    "dtype": "bfloat16",
+    "name": "ice-1920x1088-c9220a26b6d153dd"
+  },
+  {
+    "id": "shard",
+    "frames": 97,
+    "cut_frames": 96,
+    "fps": 24.0,
+    "key": "shard",
+    "prompt": "A little girl in a yellow winter coat holds a thin, beautiful shard of clear ice upright in her red mitten. Very gently she turns the icicle in the light. The winter sun refracts through it, sending a sparkle into her round wondering eyes. She squints at it and breaks into a tiny smile. A puff of breath, a few drifting snowflakes. Delicate camera drift with natural lens flare. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 3113,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "4b7645a48488a13b3e3dd9628c547f3b7eccb71223f25146f9723b1888ae245b"
+    },
+    "dtype": "bfloat16",
+    "name": "shard-1920x1088-6f0a98064e790ff7"
+  },
+  {
+    "id": "breath",
+    "frames": 49,
+    "cut_frames": 46,
+    "fps": 24.0,
+    "key": "breath",
+    "prompt": "A close portrait of a laughing Chinese boy in a blue winter coat and scarf, his cheeks pink in cold weather. He breathes out one little cloud of white condensation. The mist expands, drifts and disappears in the backlit frosty air. Soft snow falling. The camera holds the smile. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 3150,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "445e3e651f8629c1d38e86b17390cc01afcd0a42be18a94e6ce9b28c41334f3b"
+    },
+    "dtype": "bfloat16",
+    "name": "breath-1920x1088-40306418654f1288"
+  },
+  {
+    "id": "snowrun",
+    "frames": 97,
+    "cut_frames": 97,
+    "fps": 24.0,
+    "key": "snowrun",
+    "prompt": "From behind, the two small siblings in warm blue and yellow coats run away from us laughing down a white snowy path. With every running step, soft snow kicks up behind their heels. Their coats flap in the cold breeze. Camera runs gently behind, gradually allowing them to recede into the winter sun. A wide landscape with open space ahead, a continuous shot. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 3187,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "e01c6804150b734f47c11da7b194849468e73ba81357f4a437cefec261ab7625"
+    },
+    "dtype": "bfloat16",
+    "name": "snowrun-1920x1088-749d0f27a959cf80"
+  },
+  {
+    "id": "puddle",
+    "frames": 49,
+    "cut_frames": 48,
+    "fps": 24.0,
+    "key": "puddle",
+    "prompt": "Low close up, the child's red plastic sandal steps from left to right directly into a shallow puddle. The water splashes out in a real crown of droplets, sun glinting off the spray as the foot lifts and ripples spread in rings over the reflection. Wide aperture with foreground in focus. Soft cinematic slow motion. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 3224,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "27358d2aeb303ff0372796a76ed4cd10039174186288fb92d2c69d76bf83a592"
+    },
+    "dtype": "bfloat16",
+    "name": "puddle-1920x1088-9866be5e300de7f3"
+  },
+  {
+    "id": "fan",
+    "frames": 97,
+    "cut_frames": 97,
+    "fps": 24.0,
+    "key": "fan",
+    "prompt": "A little Chinese girl singing one long open-mouthed note into the breeze from a mint-green desk fan at left, from across the table. Her short hair and bangs flutter to the right as the fan spins rapidly inside its protective grille. The boy beyond starts to laugh, and she breaks into delighted giggles too. Unselfconscious candid movement. Slight breeze stirs the curtains in the late summer sun. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 3261,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "e2e7b94e96adb2d708ce87924a84a62d5313e8e8c22b036f1998a9a9958f34ed"
+    },
+    "dtype": "bfloat16",
+    "name": "fan-1920x1088-fd15bb32db8da00e"
+  },
+  {
+    "id": "plane",
+    "frames": 97,
+    "cut_frames": 96,
+    "fps": 24.0,
+    "key": "plane",
+    "prompt": "A boy aims and launches a single white folded paper airplane forward to the right, sending it gliding away in the summer air. His arm follows through. Camera pans gently right to follow the little paper plane down the long, open corridor. Colorful laundry flutters and bright green leaves sway outside the building. A child's point of view. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 3298,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "9641054659fd791511557a075a3616dd2b7e16736d71c8aeb11224883f37a261"
+    },
+    "dtype": "bfloat16",
+    "name": "plane-1920x1088-bebd7c83983b3e90"
+  },
+  {
+    "id": "bike",
+    "frames": 97,
+    "cut_frames": 95,
+    "fps": 24.0,
+    "key": "bike",
+    "prompt": "The camera tracks parallel with two children riding their bicycles to the right along a flat river path. The big brother rides ahead and his little sister follows on her own smaller red bike. Legs pedal rhythmically, wheels turn, the foreground trees move faster than the water behind them in natural parallax. Summer sun flickers and flares golden among leaves. Smooth side tracking shot. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 3335,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "291a4e40448a5363459b9b4cce1b6215d9c4447a56e274f70ffb4ef1cb982cc2"
+    },
+    "dtype": "bfloat16",
+    "name": "bike-1920x1088-de4ee67ef54773c2"
+  },
+  {
+    "id": "shadow",
+    "frames": 97,
+    "cut_frames": 96,
+    "fps": 24.0,
+    "key": "theatre",
+    "prompt": "An utterly fixed tripod close-up. A little girl occupies the far left quarter of the composition and looks at a plaster wall bathed in a steady pool of warm lamplight. Watching intently in profile, she stifles a small laugh: a small smile, her cheek rises and her chin bobs upwards just slightly with delight, her near shoulder lifts with a breath, then she relaxes, smiling softly. Her hair clip and the rim of her profile remain visible in the leftmost quarter. She watches the same point on the wall continuously. The blank amber wall covers the rest of the picture and is perfectly still with constant texture, brightness and light. Fixed lens. No change of camera position, focus, scale or angle. Softly backlit hair, fine natural 35 mm detail, a real childhood memory.",
+    "seed": 6828,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "end": "theatre",
+    "sourcehash": {
+      "key": "570dfdd870c9cf3f0b520a4bec2bf425f218e5f43371526e974c7bbb41122270",
+      "end": "570dfdd870c9cf3f0b520a4bec2bf425f218e5f43371526e974c7bbb41122270"
+    },
+    "dtype": "bfloat16",
+    "name": "shadow-1920x1088-fed11c8b8fc5cb90"
+  },
+  {
+    "id": "room",
+    "frames": 97,
+    "cut_frames": 97,
+    "fps": 24.0,
+    "key": "room",
+    "prompt": "Return to the now empty study at blue hour. The seats and computer are empty and still. The lace curtain at the left stirs inward gently, furls and settles from a light evening breeze. A corner of paper stirs. The camera pulls very slowly away from the empty bench and the switched-off computer monitor. Warm small lamp, deepening blue light from the window, a quiet lingering film shot. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 3409,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "4e26756bfbdf8033ef1cde3814c7039c112b956ae5d4b951deb71dae57187776"
+    },
+    "dtype": "bfloat16",
+    "name": "room-1920x1088-02e8b9cb882842b2"
+  },
+  {
+    "id": "stop",
+    "frames": 97,
+    "cut_frames": 95,
+    "fps": 24.0,
+    "key": "stop",
+    "prompt": "Blue hour in a Chinese city. Rain on the road, pedestrians under umbrellas in motion, raincoats, city traffic rushing past. As the evening bus arrives, a sheet of fine spray and long amber reflections sweep over the wet asphalt. Camera glides gently past the bus stop. A rain-soaked city seen in one natural continuous shot. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 3446,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "e0a210d07d12bccfc10df86249e7521fe3fac994a4a7dffe7375355a07aa7f98"
+    },
+    "dtype": "bfloat16",
+    "name": "stop-1920x1088-9f702a08425e819c"
+  },
+  {
+    "id": "glance",
+    "frames": 97,
+    "cut_frames": 96,
+    "fps": 24.0,
+    "key": "glance",
+    "prompt": "An extreme intimate close-up, the adult woman's eye shifts slightly down to the left as she watches a droplet sliding down the window. She blinks gently. Tiny streaks of amber and blue reflected street light move across her eye, the cheek rises a little in recognition. Soft handheld motion from the bus. Deep blue evening outside. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 3483,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "1af135fb706234c70055a770c499374dcbd01b81c96de0cf486e7929c388cf19"
+    },
+    "dtype": "bfloat16",
+    "name": "glance-1920x1088-fd8f98d64c23b53f"
+  },
+  {
+    "id": "record",
+    "frames": 97,
+    "cut_frames": 96,
+    "fps": 24.0,
+    "key": "record",
+    "prompt": "Over the woman's shoulder inside a moving bus. She holds a dark smartphone horizontally in both hands to film the rain on the bus window. She lifts the phone a fraction to frame the drops and holds it very steady. A droplet runs slowly down the glass; softly glowing gold and red streetlights drift sideways in the wet blue evening and on the phone display. A little synchronized sway of the bus. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 3520,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "9f1c42f859394ce89d0824638615a0a4d9953af3ddc7f87d1d3ae937054b02da"
+    },
+    "dtype": "bfloat16",
+    "name": "record-1920x1088-6caa7ae48f8ffd5b"
+  },
+  {
+    "id": "send",
+    "frames": 97,
+    "cut_frames": 97,
+    "fps": 24.0,
+    "key": "send",
+    "prompt": "Looking down at the woman's hands on the bus. Her thumb hesitates over the phone, then taps on the screen once to send the short video. Her thumb moves away and her grip relaxes. No change of viewpoint. Warm street light slides across the fingers of her hand and the cuff of her mustard sweater as the bus moves. Shallow focus on the knuckles and thumb. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 3557,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "04f7e61d91093883350d9090b3ab1a5b6141225ce6a63f4bf616580164594299"
+    },
+    "dtype": "bfloat16",
+    "name": "send-1920x1088-4b0e300c0ead26d1"
+  },
+  {
+    "id": "inbox",
+    "frames": 105,
+    "cut_frames": 95,
+    "fps": 24.0,
+    "key": "inbox",
+    "prompt": "Fixed camera. A man in a worn denim shirt is sitting in his living room, staring down at a message on his phone. He pauses as he remembers something from long ago. His eyebrows lift in recognition, his eyes soften, and slowly a small smile forms at the corner of his mouth. He holds the smile while continuing to look at the message. His face remains in the same position and in sharp focus throughout. Steady warm light from the table lamp, soft blue evening light coming from the window. One restrained, continuous cinematic 35mm film shot.",
+    "seed": 4093,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "ed4b4bbc9f686d3b4e5ee3404f3b1747505bc9c819c904f4b96ce2e638d8d92f"
+    },
+    "dtype": "bfloat16",
+    "name": "inbox-1920x1088-e273490d8c1bf67d"
+  },
+  {
+    "id": "answer",
+    "frames": 97,
+    "cut_frames": 95,
+    "fps": 24.0,
+    "key": "answer",
+    "prompt": "Gentle side portrait of the same man at home, the telephone held near his mouth to send a voice message. His crooked grin spreads. He speaks a single short warm sentence into the phone, his eyes crease, and he chuckles affectionately. Keeps the phone steady in his hand. Warm gold light meets the blue from the window, handheld close-up with a slight drift toward the smile. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 3631,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "509006ab5842c34b7bdb314e0da197bf3eefb77764b1f05deb1ee4f6ab9f44d8"
+    },
+    "dtype": "bfloat16",
+    "name": "answer-1920x1088-c5b7610b368ed162"
+  },
+  {
+    "id": "relief",
+    "frames": 97,
+    "cut_frames": 96,
+    "fps": 24.0,
+    "key": "relief",
+    "prompt": "Inside the moving bus, a woman listens to a message with her phone held by her ear. She looks down, the corners of her mouth lift, then she breaks into a small, unexpected laugh. She looks out to the left at the rain, eyes crinkling with a warm smile. Amber lights drift across her cheek, with blue reflections in the window beside her, close handheld framing. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 3668,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "0b752418a0a4817dde00f6c98a740c3a9919e264ff9dbd897dadcdad7c45cf3f"
+    },
+    "dtype": "bfloat16",
+    "name": "relief-1920x1088-967fd38c08692772"
+  },
+  {
+    "id": "second",
+    "frames": 97,
+    "cut_frames": 96,
+    "fps": 24.0,
+    "key": "second",
+    "prompt": "In a steady floor-level view, the adult man's denim sleeve extends as his large hand gently pushes a whole green sofa cushion horizontally across the wooden floor toward the child's little yellow socked feet on the left. The child stands still on the orange cushion. The green pillow slides smoothly to the LEFT until the two cushions are almost touching, and is held there. Warm light in the apartment, dark blue outside the window. Same low fixed camera all the way. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 3705,
+    "end": "second_end",
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "3bca795924cd82a2ac11f0834d008f1f4a2a1bef8e5746001c2d1c009d147765",
+      "end": "e06a895da92c7db6eb48d9dd44d21135a1156d156819720174fd1a943b6fb4cb"
+    },
+    "dtype": "bfloat16",
+    "name": "second-1920x1088-6a4b1b6d42a8418e"
+  },
+  {
+    "id": "together",
+    "frames": 97,
+    "cut_frames": 96,
+    "fps": 24.0,
+    "key": "together",
+    "prompt": "A little girl in lilac trousers leans forward from the sofa cushion into her father's arms. He draws her gently into a hug, smiling with his eyes closing as she presses her cheek against his. They rock together and laugh. He stays low on the floor with her. Gentle handheld camera makes a small push closer in the warm interior of the room. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 3742,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "fd0d3028a8dba029579d809d8e0c1cd65689114730da55bcd1b677321f2bbf5f"
+    },
+    "dtype": "bfloat16",
+    "name": "together-1920x1088-33417f06e665e596"
+  },
+  {
+    "id": "laugh",
+    "frames": 81,
+    "cut_frames": 81,
+    "fps": 24.0,
+    "key": "laugh",
+    "prompt": "The two little siblings pressed cheek to cheek behind the bus window burst into real, uncontrollable giggles together. Their shoulders bounce, the boy tilts his head toward the little girl, both looking down at the same raindrop. A bright bead of rain slips down the window. Reflections of leaves and sun move across their faces as the bus rolls on. An affectionate candid shot through real glass. Natural delicate slow motion. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 3779,
+    "res": [
+      1920,
+      1088
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "621104bb7b0000fe9421cfc65abf6f376742918c1443b3a7d57d8e489130bcce"
+    },
+    "dtype": "bfloat16",
+    "name": "laugh-1920x1088-4d946f123fdfe0d8"
+  },
+  {
+    "id": "road",
+    "frames": 169,
+    "cut_frames": 162,
+    "fps": 24.0,
+    "key": "road",
+    "prompt": "A long tranquil shot in warm late afternoon light after a shower. From a fixed viewpoint under the trees, a small old blue and cream bus steadily drives away from the camera toward the vanishing point down the wet tree-lined street. Distant taillights slowly get smaller and indistinct. Leaves stir in the breeze and reflected sunlight shimmers gently in the puddles. The camera stays entirely still, the road is left behind, a summer afternoon lingers. Continuous live-action shot. Natural movement and realistic light. Fine-grained 35mm film, intimate documentary cinematography.",
+    "seed": 3816,
+    "res": [
+      1600,
+      896
+    ],
+    "s2": 3,
+    "sourcehash": {
+      "key": "2e84a387c3209c4346123fccc2cfc9f13e5a23c41e5f5d6d819d12e97737c1ae"
+    },
+    "dtype": "bfloat16",
+    "name": "road-1600x896-5ebe13c484d81440"
+  }
+]
